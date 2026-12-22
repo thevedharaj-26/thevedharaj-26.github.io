@@ -1,0 +1,18 @@
+# Personal reference photos (NEVER commit)
+vedha/
+
+# Local tooling / working docs
+.agents/
+.playwriter-eval.js
+asset-prompts.md
+prompt.md
+laptop-portfolio.html
+
+# Intermediate / unused assets (only plate.webp, caseplate.webp, cut.png, trans.mp4 are needed)
+assets/chatgpt_plate_raw.png
+assets/chatgpt_caseplate_raw.png
+assets/plate.png
+assets/caseplate.png
+assets/start_frame.png
+assets/end_frame.png
+assets/trans_raw_3s.mp4
