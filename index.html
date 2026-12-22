@@ -267,7 +267,7 @@ body.is-case .screen-hit{display:block}
 <div class="stage" id="stage">
   <div class="frame" id="frame">
     <!-- Replaceable red-studio hero & dive assets (swap URLs when personal portrait + Kling clip are ready) -->
-    <img class="layer plate" id="plate" alt="Studio hero portrait with laptop">
+    <img class="layer plate" id="plate" src="./assets/plate.webp" width="2048" height="1360" fetchpriority="high" decoding="async" alt="Studio hero portrait with laptop">
     <svg class="wm pre" id="wm" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
       <defs><linearGradient id="wmg" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
@@ -276,10 +276,10 @@ body.is-case .screen-hit{display:block}
       </linearGradient></defs>
       <text x="14" y="214" textLength="1412" lengthAdjust="spacingAndGlyphs" fill="url(#wmg)">VEDHARAJ</text>
     </svg>
-    <img class="layer cut" id="cut" alt="">
+    <img class="layer cut" id="cut" src="./assets/cut.webp" width="2048" height="1360" fetchpriority="high" decoding="async" alt="">
     <div class="script pre" id="script">full-stack &amp; ai</div>
     <div class="badge pre" id="badge">
-      <img id="badgeImg" alt="">
+      <img id="badgeImg" width="1200" height="1500" decoding="async" alt="">
       <div class="card">
         <h4>RESUME</h4><span class="yr">2026 ↗</span>
         <div class="role">FULL-STACK // AI SYSTEMS</div>
@@ -292,7 +292,7 @@ body.is-case .screen-hit{display:block}
       <a class="hit" id="badgeHit" href="https://docs.google.com/document/d/1Vydg3TokHzUVemRuZKznkxrT_VnhIZGE/export?format=pdf" target="_blank" rel="noopener noreferrer" aria-label="Open resume in new tab" title="Open resume (PDF)"></a>
     </div>
     <video class="trans" id="trans" muted playsinline preload="auto"></video>
-    <img class="layer caseplate" id="caseplate" alt="">
+    <img class="layer caseplate" id="caseplate" src="./assets/caseplate.webp" width="2048" height="1360" decoding="async" alt="">
     <div class="screen-hit" id="screenHit" title="Next case"></div>
     <div class="screen" id="screen"><div class="flash" id="flash"></div></div>
   </div>
@@ -352,7 +352,7 @@ const CF = 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1
 const A = {
   plate: './assets/plate.webp',
   casePlate: './assets/caseplate.webp',
-  cut: './assets/cut.png',
+  cut: './assets/cut.webp',
   badge: 'https://images.higgs.ai/?default=1&output=webp&url=' + encodeURIComponent(CF + 'hf_20261111_001143_65c037e6-0768-4b12-9f17-17be132ce16b.png') + '&w=1200&q=85',
   trans: './assets/trans.mp4'
 };
